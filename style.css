@@ -35,7 +35,7 @@ nav img {
     width: 200px;
 }
 .English{
-    padding: 5px 35px;
+    padding: 5px 15px;
     background-color: transparent;
     color: white;
     border:1px solid white;
@@ -111,7 +111,6 @@ nav img {
 }
 .container{
      background-color: black;
-    /* height: 400px; */
     padding: 0px 100px;
     position: relative;
     color: white;
@@ -156,6 +155,7 @@ display: flex;
     padding: 13px;
     background: linear-gradient(135deg, #1c1f3a, #2a0f2e);
 border-radius: 10%;
+position: relative;
 }
 .reasons{
     font-size: 30px;
@@ -167,10 +167,20 @@ border-radius: 10%;
 .boxes{
     display: flex;
     gap: 9px;
-    padding-left:100px ;
+    padding-left:80px ;
     padding-top: 30px;
     font-size:5px ;
-    margin: 10px;
+    margin: px;
+     display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.boxes i{
+    position: absolute;
+  bottom: 20px;
+  right: 20px;
+  font-size: 40px;
+  color: pink;
 }
 
 .text{
@@ -193,7 +203,7 @@ border-radius: 10%;
 .faqbox{
     font-size: 34px;
     display: flex;
-    padding-right: 50px;
+    padding-right: 0px;
     justify-content: space-between;
     background-color: #2d2d2d;
   padding: 15px;
@@ -214,7 +224,8 @@ font-size: 10px;
 }
 .email-section{
 text-align:center;
-margin-top:40px;
+margin-top:20px;
+
 }
 
 .email-box{
@@ -250,9 +261,11 @@ color:#b3b3b3;
 }
 
 .footer-links{
+
 display:grid;
 grid-template-columns:repeat(4,1fr);
 margin-top:20px;
+margin-left:30px ;
 }
 
 .footer-links a{
@@ -265,5 +278,25 @@ font-size:15px;
 p{
     font-size: 20px;
     margin: 0;
-    padding: 0;
+    padding: 30px;
+}
+footer{
+    margin-left: 0;
+}
+.last{
+    margin: 30px;
+    height: 30vh;
+    background-color: black;
+}
+
+.last div{
+   padding: 10px;
+    
+}
+section .buttons{
+    margin: 40px;
+}
+.faqbox{
+    display: flex;
+    justify-content: space-between;
 }
